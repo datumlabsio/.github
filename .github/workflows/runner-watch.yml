@@ -198,7 +198,7 @@ jobs:
   tell-somebody:
     needs: watch
     if: needs.watch.outputs.went-offline == 'true'
-    uses: datumlabsio/actions/.github/workflows/notify.yml@v1.16.1
+    uses: datumlabsio/actions/.github/workflows/notify.yml@v1.17.0
     with:
       summary: "The self-hosted runner is offline — CI has failed over to GitHub-hosted"
       detail: ${{ needs.watch.outputs.detail }}
